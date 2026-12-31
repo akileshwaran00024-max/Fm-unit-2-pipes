@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Fluid Guide</string>
+    <string name="course_code">CE25C12</string>
+    <string name="unit_subtitle">Unit 2: Kinematics &amp; Dynamics</string>
+    <string name="action_print_pdf">Print / Save PDF</string>
+    <string name="action_share_html">Export HTML</string>
+    <string name="action_quick_nav">Sections</string>
+    <string name="share_chooser_title">Export CE25C12 Unit 2 HTML Guide</string>
+    <string name="export_error_message">Could not export the HTML guide.</string>
+    <string name="print_job_name">CE25C12_Unit2_Fluid_Kinematics_and_Dynamics</string>
+</resources>
+

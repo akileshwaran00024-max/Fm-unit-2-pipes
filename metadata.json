@@ -1,0 +1,6 @@
+{
+  "name": "Fluid Guide",
+  "description": "CE25C12 Fluid Mechanics and Machinery Unit 2 interactive study guide, animated Venturi simulator, calculators, SVG diagrams, and printable A4 cheat sheet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
