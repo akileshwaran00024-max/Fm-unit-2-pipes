@@ -279,9 +279,11 @@ private fun StudyGuideWebView(
     val context = LocalContext.current
     val webView = remember {
         WebView(context).apply {
+            setBackgroundColor(android.graphics.Color.WHITE)
             settings.apply {
                 javaScriptEnabled = true
                 domStorageEnabled = true
+                textZoom = 100
                 loadWithOverviewMode = true
                 useWideViewPort = true
                 setSupportZoom(true)
@@ -304,6 +306,11 @@ private fun StudyGuideWebView(
                     val uri = request?.url?.toString() ?: return true
                     // Restrict strictly to the bundled offline study guide asset
                     return uri != ASSET_URL && !uri.startsWith("$ASSET_URL#")
+                }
+
+                override fun onPageFinished(view: WebView?, url: String?) {
+                    super.onPageFinished(view, url)
+                    onProgressChanged(100)
                 }
             }
             webChromeClient = object : WebChromeClient() {
